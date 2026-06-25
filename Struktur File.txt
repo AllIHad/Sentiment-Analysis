@@ -1,0 +1,108 @@
+Tugas AI/
+│
+├── .env
+├── main.py
+├── requirements.txt
+│
+├── agents/
+│   ├── __init__.py
+│   ├── market_agent.py
+│   ├── news_agent.py
+│   └── report_agent.py
+│
+├── analysis/
+│   ├── __init__.py
+│   ├── technical.py
+│   ├── sentiment.py
+│   └── news_analyzer.py
+│
+├── config/
+│   ├── __init__.py
+│   └── settings.py
+│
+├── data/
+│   ├── __init__.py
+│   ├── twelvedata_client.py
+│   └── news_collector.py
+│
+├── llm/
+│   ├── __init__.py
+│   └── gemma_client.py
+│
+├── reports/
+│
+└── output/
+
+1. Main.py
+Membaca watchlist saham.
+Memanggil Market Agent.
+Memanggil News Agent.
+Membuat laporan.
+Menyimpan PDF.
+
+2. Market_agent.py
+Ticker
+ ↓
+TwelveData
+ ↓
+Technical Analysis
+ ↓
+Market Summary
+
+3. news_agent.py
+Ticker
+ ↓
+Google News RSS
+ ↓
+Headline Collection
+ ↓
+Gemma
+ ↓
+News Summary
+
+4.report_agent.py
+Market Data
++
+News Analysis
+↓
+Text Report
+(NVDA SECTION
+
+Price
+RSI
+Trend
+
+News Analysis)
+
+5.technical.py
+Menghitung indikator teknikal
+(SMA20
+SMA50
+RSI
+Trend)
+
+6.sentiment.py
+(Bullish
+Neutral
+Bearish)
+
+7.news_analyzer.py
+Penghubung antara berita dan LLM.
+
+8.settings.py
+Mengambil konfigurasi dari .env.
+
+9.twelvedata_client.py
+Mengambil harga saham.
+(Date
+Open
+High
+Low
+Close
+Volume)
+
+10.news_collector.py
+Mengambil berita
+
+11.gemma_client.py
+Komunikasi dengan Ollama.
